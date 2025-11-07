@@ -1,0 +1,12 @@
+requests
+ipykernel
+fastapi
+uvicorn
+SQLAlchemy
+pymupdf
+python-pptx
+pytesseract
+mammoth
+azure-storage-blob
+chromadb
+pydantic
